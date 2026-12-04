@@ -35,7 +35,7 @@
         "nails/module-auth": "dev-feature/pre-new-admin",
         "nails/module-console": "dev-feature/pre-new-admin",
         "nails/module-housekeeping": "dev-feature/pre-new-admin",
-        "phpmailer/phpmailer": "^6.0"
+        "phpmailer/phpmailer": "^7.4"
     },
     "require-dev": {
         "nails/module-find-replace": "dev-feature/pre-new-admin",
